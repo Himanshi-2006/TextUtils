@@ -4,6 +4,7 @@ import Alert from './components/Alert';
 import NavBar from './components/NavBar';
 import TextForm from './components/TextForm';
 import About from './components/About';
+// import logo from './logo.svg';
 
 import {
   BrowserRouter,
